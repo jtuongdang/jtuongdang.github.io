@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="description" content="Đặng J Tường · Personal projects in backend systems, applied AI and multiplayer games.">
+  <meta property="og:title" content="Đặng J Tường — Portfolio">
+  <meta property="og:description" content="Personal projects in backend systems, applied AI and multiplayer games.">
+  <meta property="og:url" content="https://jtuongdang.github.io/">
+  <meta property="og:image" content="https://jtuongdang.github.io/assets/workspace.webp">
+  <link rel="canonical" href="https://jtuongdang.github.io/">
+  <title>Đặng J Tường — Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/avatar.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">JT</span><span>J. Tường</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#notes">Notes</a>
+        <a href="#about">About me</a>
+      </nav>
+      <div class="header-actions">
+        <a class="github-header" href="https://github.com/jtuongdang">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-name">Hi, I’m Đặng J Tường</p>
+        <h1 id="hero-title"><span>I build software</span> <em>for real work.</em></h1>
+        <p class="hero-lede">I turn concrete problems into tools and games people can try, from desktop workflows and AI agents to multiplayer games.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects"><span>Explore projects</span><span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#about"><span>About me</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img fetchpriority="high" src="assets/workspace.webp" width="1350" height="1013" alt="Illustrated workspace beside a river-facing window">
+        <figcaption><span>Workspace illustration</span><span>Cần Thơ, Vietnam</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="container work" id="projects" aria-labelledby="projects-title">
+      <div class="section-intro">
+        <div>
+          <h2 id="projects-title">Selected projects</h2>
+          <p>A selection of projects from my GitHub.</p>
+        </div>
+        <a class="text-link archive-link" href="https://github.com/jtuongdang?tab=repositories"><span>All repositories</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="systems" aria-pressed="false">Backend &amp; Desktop</button>
+        <button type="button" data-filter="ai" aria-pressed="false">Applied AI</button>
+        <button type="button" data-filter="game" aria-pressed="false">Games</button>
+      </div>
+      <p id="project-status" class="visually-hidden" aria-live="polite"></p>
+      <div class="project-grid" id="project-grid"></div>
+      <noscript><p>Browse my projects on <a href="https://github.com/jtuongdang">GitHub</a>.</p></noscript>
+    </section>
+
+    <section class="notes" id="notes" aria-labelledby="notes-title">
+      <div class="container notes-inner">
+        <div>
+          <h2 id="notes-title">Technical notes</h2>
+          <p>Three design decisions from projects I’ve built.</p>
+        </div>
+        <div class="note-list" id="note-list"></div>
+      </div>
+    </section>
+
+    <section class="container about" id="about" aria-labelledby="about-title">
+      <div class="about-card">
+        <img src="assets/avatar.png" alt="" width="112" height="112" loading="lazy" decoding="async">
+        <div>
+          <h2 id="about-title">Đặng J Tường</h2>
+          <p class="about-location">Cần Thơ, Vietnam</p>
+          <p>I work on backend systems, desktop apps, applied AI and multiplayer games. I mostly use C#, Java, Python, React and TypeScript.</p>
+          <a class="text-link" href="https://github.com/jtuongdang"><span>@jtuongdang</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>Đặng J Tường</span>
+    <a href="#top"><span>Back to top</span> <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <article class="modal">
+      <button class="close" id="close-detail" type="button" aria-label="Close" autofocus>×</button>
+      <p class="category" id="detail-category"></p>
+      <h2 id="detail-title"></h2>
+      <div id="detail-body"></div>
+      <div class="dialog-actions" id="detail-links"></div>
+    </article>
+  </dialog>
+</body>
+</html>
