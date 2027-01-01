@@ -58,15 +58,6 @@ const projects = [
     ]
   },
   {
-    name: "VietTour", repo: "web_manage_booking_tour_travel", category: "systems",
-    stack: ["ASP.NET Core", "React"],
-    summary: "Tour booking and operations with time-limited reservations and seat capacity checks.",
-    detail: [
-      "VietTour uses ASP.NET Core 10 and React to support tour booking and trip operations.",
-      "Seat reservations expire after a limited period, and capacity checks prevent overselling departures."
-    ]
-  },
-  {
     name: "Chest X-ray Detection", repo: "yolo-unet-cxr-segmentation", category: "ai",
     stack: ["Python", "YOLO11", "U-Net++"],
     summary: "A research experiment in abnormality detection and lung segmentation on chest X-rays.",
