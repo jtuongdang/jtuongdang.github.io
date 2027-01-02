@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse" x="10" y="10">
+      <circle cx="10" cy="10" r="1.2" fill="#647d68" opacity=".35"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".68" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="field">
+      <ellipse cx="320" cy="240" rx="350" ry="250" fill="url(#fade)"/>
+    </mask>
+    <linearGradient id="top" x2=".9" y2="1">
+      <stop stop-color="#426b54"/>
+      <stop offset="1" stop-color="#203c2f"/>
+    </linearGradient>
+    <linearGradient id="sage" x2="0" y2="1">
+      <stop stop-color="#82a18a"/>
+      <stop offset="1" stop-color="#c4d9b6"/>
+    </linearGradient>
+    <g id="layer" stroke="#254635" stroke-width="2" stroke-linejoin="round">
+      <path d="M-172 0v19q0 6 10 11L-15 105q15 8 30 0l147-75q10-5 10-11V0Z"/>
+      <path d="M0 90v19q7.5 0 15-4l147-75q10-5 10-11V0Z" fill="#122e21" stroke="none" opacity=".3"/>
+    </g>
+    <path id="face" d="M-162-11l147-75q15-8 30 0l147 75q20 11 0 22L15 86q-15 8-30 0l-147-75q-20-11 0-22Z"/>
+    <g id="node" fill="#f7f5ee" stroke="#365340" stroke-width="2">
+      <circle r="6"/>
+      <circle r="2.4" fill="#365340" stroke="none"/>
+    </g>
+    <g id="light" fill="#f2bd6f" transform="skewY(27)">
+      <circle r="3"/><circle cx="11" r="3"/><circle cx="22" r="3"/>
+    </g>
+    <path id="cross" d="M-5 0H5M0-5V5" stroke="#55715a" stroke-width="1.5"/>
+  </defs>
+
+  <path fill="url(#dots)" mask="url(#field)" d="M0 0h640v480H0z"/>
+  <use href="#cross" x="100" y="80"/><use href="#cross" x="540" y="80"/>
+  <use href="#cross" x="140" y="420"/><use href="#cross" x="500" y="420"/>
+
+  <!-- Traces and vias behind the three planes -->
+  <g stroke="#61816a" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M204 166 112 120H60M180 232l-64-32H40M200 261l-78 39H76M235 325l-126 63H70"/>
+    <path d="M418 171l108-54h54M477 226l58-29h65M446 275l94 47h40M411 326l124 62h35"/>
+  </g>
+  <use href="#node" x="60" y="120"/><use href="#node" x="40" y="200"/>
+  <use href="#node" x="76" y="300"/><use href="#node" x="70" y="388"/>
+  <use href="#node" x="580" y="117"/><use href="#node" x="600" y="197"/>
+  <use href="#node" x="580" y="322"/><use href="#node" x="570" y="388"/>
+  <g fill="#d19a4d">
+    <circle cx="112" cy="120" r="4"/><circle cx="122" cy="300" r="4"/>
+    <circle cx="535" cy="197" r="4"/><circle cx="540" cy="322" r="4"/>
+  </g>
+
+  <g transform="translate(320 326)">
+    <use href="#face" y="34" fill="#294535" opacity=".08"/>
+    <use href="#layer" fill="#45654e"/>
+    <use href="#face" fill="url(#sage)" stroke="#254635" stroke-width="2"/>
+    <use href="#face" transform="scale(.85)" stroke="#65886b" stroke-width="1.5"/>
+    <use href="#light" x="-131" y="38"/>
+  </g>
+  <g transform="translate(320 231)">
+    <use href="#layer" fill="#b3c7aa"/>
+    <use href="#face" fill="#f8f8ed" stroke="#254635" stroke-width="2"/>
+    <use href="#face" transform="scale(.85)" stroke="#95ac91" stroke-width="1.5"/>
+    <path d="M-133 38l34 17M-90 60l8 4" stroke="#365340" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M158 161v78m324-78v78M158 256v78m324-78v78M320 245v77M320 340v77"
+        stroke="#365340" stroke-width="1.6" stroke-dasharray="4 5"/>
+  <g transform="translate(320 136)">
+    <use href="#layer" fill="#203b2e"/>
+    <use href="#face" fill="url(#top)" stroke="#203b2e" stroke-width="2"/>
+    <use href="#face" transform="scale(.88)" stroke="#96b597" stroke-width="1.2" opacity=".6"/>
+    <g transform="matrix(1.06 -.30 .12 .76 0 0)" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+      <path d="M-31-23-58 0l27 23M31-23 58 0 31 23" stroke="#f8f6eb"/>
+      <path d="M12-35-12 35" stroke="#f2bd6f"/>
+    </g>
+    <use href="#light" x="-131" y="38"/>
+  </g>
+</svg>
